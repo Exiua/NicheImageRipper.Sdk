@@ -1,6 +1,6 @@
 [submodule "lib/CsWebDriverClient"]
 	path = lib/CsWebDriverClient
-	url = git@exiua.github.com:Exiua/CsWebDriverClient.git
+	url = https://github.com/Exiua/CsWebDriverClient.git
 [submodule "lib/FlareSolverrIntegration"]
 	path = lib/FlareSolverrIntegration
-	url = git@exiua.github.com:Exiua/FlareSolverrIntegration.git
+	url = https://github.com/Exiua/FlareSolverrIntegration.git
